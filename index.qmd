@@ -32,7 +32,7 @@ affiliations:
 
 ![](Figures/CV.svg){height="100%" fig-align="center"}
 
-\
+
 
 
 # Métier enseignant-chercheur {.part-slide}
@@ -44,18 +44,111 @@ affiliations:
 |  2. **Infos pratiques**                                                       |
 +--------------------------------------+
 
-## Types de postes
+## Different positions and timeline
+
+
+
+:::: {.columns}
+
+::: {.column width="40%"}
 
 * CNRS researcher (Chercheur CNRS)
 * Civil servant Assistant Professor (Maître de conférence (ministère de l'enseignement supérieur et de la recherche))
-  * Nécessite la qualification
-* Other Assistant Professor's positions (Enseignant chercheur dans d'autres ministères)
-  * Mines
-  * École polytechnique
-  * Ponts
-  * ENSTA
-  * Supaéro
-  * etc.
+  * *Qualification* is required
+    * At least one first-authored paper
+    * at least 64h of teaching
+    * A PhD
+* Other Assistant Professor's positions (Enseignant chercheur dans d'autres ministères) 
+  * You need to look on each websites individually or keep an ear out
+    * Mines
+    * École polytechnique
+    * Ponts
+    * ENSTA
+    * Supaéro
+    * etc.
+
+
+:::
+
+::: {.column width="60%"}
+
+::: {.fragment .fade-left}
+
+![](Figures/Timeline.svg){width="100%" fig-align="center"}
+
+:::
+
+:::
+
+::::
+
+
+## Application
+
+:::: {.columns}
+
+::: {.column width="50%"}
+
+:::: {.mybox}
+
+::: {.mybox-header}
+Research aspects (Both CNRS and Ass. Prof.)
+
+:::
+
+::: {.mybox-body}
+* Need a research project
+  * A roughly five-year long research project you want to tackle
+  * To be built with the lab where you apply
+    * Must be coherent with what they do and identified possible collaborations
+    * Must also show what **YOUR** profile brings to the lab, show **YOUR** point of view and scientific *school of thoughts* 
+  * If there is a precise requirement on the job proposal, need to reference those in the project 
+* Show every "extra curricular" activities
+  * If you where involved in your lab scientific life mention it ! 
+    * Seminar organisation
+    * Scientific days, and so on, ...
+
+    :::: {style='margin-top: 1em;'}
+    ::::
+:::
+
+::::
+
+:::
+
+::: {.column width="50%"}
+
+::: {.fragment .fade-left}
+
+:::: {.mybox}
+
+::: {.mybox-header}
+Teaching
+:::
+
+::: {.mybox-body}
+Here also
+
+  * Show what YOU bring
+    * Do you master specific tools
+    * What experience do you have
+    * What is **your** view on teaching
+      * Idea of teaching evolution ? 
+  * Reassure on you capacity to the the expected teaching if explicitly mention on the job description
+  * Mention the courses you could build
+  * Build the project on your past experiences and training
+  * But here also mention that you will of course adapt to the needs
+    * Do ne say "I will teach FEM" but "If needed I could teach FEM or help with the labs"
+
+:::
+
+::::
+
+:::
+
+:::
+
+::::
 
 
 
@@ -108,7 +201,7 @@ indice_majore_ENSTA_default = np.array([start_indice_default + i * jump_indice f
 indice_majore_ENSTA_CPJ = np.array([start_indice_CPJ + i * jump_indice for i in range(number_years)])
 years_ENSTA = np.array([0] + [3] * (number_years - 1))
 
-Prime = 6400 / 12
+Prime = 3800 / 12
 Prime_2 = 6400 / 12
 
 
@@ -121,7 +214,7 @@ Salaire_mcf = indice_majore_mcf * valeur_point
 indémnite_residence_mcf_ENS = 0.03 * Salaire_mcf_ENS
 indémnite_residence_mcf = 0.03 * Salaire_mcf
 Salaire_ENSTA_default_prime = Salaire_ENSTA_default + Prime
-Salaire_ENSTA_CPJ_prime = Salaire_ENSTA_CPJ + Prime_2
+Salaire_ENSTA_CPJ_prime = Salaire_ENSTA_CPJ + Prime
 
 
 Prime_mieux = 3000 / 12
@@ -130,7 +223,7 @@ Prime_mieux = 3000 / 12
 import plotly.graph_objects as go
 fig = go.Figure()
 fig.add_trace(go.Scatter(x=np.cumsum(years_ENSTA), y=Salaire_ENSTA_default, visible='legendonly', mode='lines+markers', name=f' IM {start_indice_default} (salaire seul)', line=dict(color='skyblue', dash='dash', shape='hv'), marker=dict(symbol='cross')))
-fig.add_trace(go.Scatter(x=np.cumsum(years_ENSTA), y=Salaire_ENSTA_default_prime, mode='lines+markers', name=f' IM {start_indice_default} (avec C1) ', line=dict(color='skyblue', shape='hv'), marker=dict(symbol='circle')))
+fig.add_trace(go.Scatter(x=np.cumsum(years_ENSTA), y=Salaire_ENSTA_default_prime, visible='legendonly', mode='lines+markers', name=f' IM {start_indice_default} (avec C1) ', line=dict(color='skyblue', shape='hv'), marker=dict(symbol='circle')))
 
 
 fig.add_trace(go.Scatter(x=np.cumsum(years_ENSTA), y=Salaire_ENSTA_CPJ, visible='legendonly', mode='lines+markers', name=f'IM {start_indice_CPJ} (salaire seul) ', line=dict(color='blue', dash='dash', shape='hv'), marker=dict(symbol='cross')))
@@ -147,7 +240,7 @@ fig.add_trace(go.Scatter(x=np.cumsum(years_mcf_default), y=res * Salaire_mcf, vi
 fig.add_trace(go.Scatter(x=np.cumsum(years_mcf_default), y=res * Salaire_mcf + RIPEC, visible='legendonly', mode='lines+markers', name='MCF (C1) ', line=dict(color='chocolate', dash='dash', shape='hv'), marker=dict(symbol='circle')))
 
 ############## Plotly
-fig.update_layout(title='Évolution de la rémunération', xaxis_title='Ancienneté (années)', yaxis_title='Rémunération mensuelle (€)', template='plotly_white', legend=dict(title='Catégorie'), font=dict(size=12), width=1000, height=600)
+fig.update_layout(title='Salary evolution', xaxis_title='Ancienneté (années)', yaxis_title='Rémunération mensuelle (€)', template='plotly_white', legend=dict(title='Catégorie'), font=dict(size=12), width=1000, height=600)
 fig.update_xaxes(showgrid=True, gridwidth=1, gridcolor='lightgrey')
 fig.update_yaxes(showgrid=True, gridwidth=1, gridcolor='lightgrey')
 
