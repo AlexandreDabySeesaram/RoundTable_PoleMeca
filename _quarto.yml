@@ -41,5 +41,5 @@ progress: true
 touch: true
 controls: true
 loadIcons: true
-bibliography: ../Pres-2026.bib
+# bibliography: ../Pres-2026.bib
 csl: Template/apa.csl
