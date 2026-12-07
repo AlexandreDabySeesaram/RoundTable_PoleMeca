@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 840" width="100%" height="auto" font-family="Georgia, &#39;Times New Roman&#39;, serif">
+  <defs>
+    
+    <linearGradient id="mcfGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2b3bf5" />
+      <stop offset="100%" stop-color="#c935f5" />
+    </linearGradient>
+
+    
+    <linearGradient id="cnrsGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#140c34" />
+      <stop offset="100%" stop-color="#2b3bf5" />
+    </linearGradient>
+
+    
+    <filter id="cardShadow" x="-10%" y="-10%" width="125%" height="130%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3.5" flood-color="#000000" flood-opacity="0.16" />
+    </filter>
+  </defs>
+
+  
+  <rect width="820" height="840" fill="#ffffff" />
+
+  
+  <g transform="translate(175, 32)" font-size="14" font-weight="bold" fill="#1e293b">
+    <rect x="0" y="-11" width="24" height="14" fill="url(#mcfGrad)" />
+    <text x="32" y="0">Maître de Conférences (Left)</text>
+
+    <rect x="275" y="-11" width="24" height="14" fill="url(#cnrsGrad)" />
+    <text x="307" y="0">CNRS Chargé de Recherche (Right)</text>
+  </g>
+
+  
+  <line x1="410" y1="60" x2="410" y2="800" stroke="#2233ee" stroke-width="3" />
+  <polygon points="410,815 402,795 410,800 418,795" fill="#2233ee" />
+
+
+  
+  
+  
+  <g transform="translate(0, 115)">
+    
+    <line x1="330" y1="0" x2="410" y2="0" stroke="#2233ee" stroke-width="3" />
+    <circle cx="410" cy="0" r="6" fill="#0f172a" stroke="#2233ee" stroke-width="2.5" />
+    
+    <text x="428" y="5" text-anchor="start" font-size="14" font-weight="bold" fill="#0f172a">Nov – Dec</text>
+    
+    <g filter="url(#cardShadow)">
+      <rect x="60" y="-46" width="270" height="92" fill="#ffffff" />
+      <rect x="60" y="-46" width="270" height="28" fill="url(#mcfGrad)" />
+    </g>
+    <text x="195" y="-27" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">Qualification (CNU)</text>
+    <text x="195" y="2" text-anchor="middle" font-size="13" fill="#111827">Opens in November</text>
+    <text x="195" y="18" text-anchor="middle" font-size="11.5" fill="#4b5563">(check exact dates)</text>
+    <text x="195" y="34" text-anchor="middle" font-size="13" fill="#111827">Closes mid-December</text>
+  </g>
+
+
+  
+  
+  
+  <g transform="translate(0, 210)">
+    <line x1="410" y1="0" x2="490" y2="0" stroke="#2233ee" stroke-width="3" />
+    <circle cx="410" cy="0" r="6" fill="#0f172a" stroke="#2233ee" stroke-width="2.5" />
+    <text x="392" y="5" text-anchor="end" font-size="14" font-weight="bold" fill="#0f172a">Early Jan (~6th)</text>
+    
+    <g filter="url(#cardShadow)">
+      <rect x="490" y="-48" width="270" height="96" fill="#ffffff" />
+      <rect x="490" y="-48" width="270" height="28" fill="url(#cnrsGrad)" />
+    </g>
+    <text x="625" y="-29" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">CNRS Written File</text>
+    <text x="625" y="-1" text-anchor="middle" font-size="13" fill="#111827">Opens Dec, due ~Jan 6</text>
+    <text x="625" y="17" text-anchor="middle" font-size="11.5" fill="#4b5563">(Note: ~June 6 is typically</text>
+    <text x="625" y="32" text-anchor="middle" font-size="11.5" fill="#4b5563">for other/2nd-wave calls)</text>
+  </g>
+
+
+  
+  
+  
+  <g transform="translate(0, 305)">
+    <line x1="330" y1="0" x2="410" y2="0" stroke="#2233ee" stroke-width="3" />
+    <circle cx="410" cy="0" r="6" fill="#0f172a" stroke="#2233ee" stroke-width="2.5" />
+    <text x="428" y="5" text-anchor="start" font-size="14" font-weight="bold" fill="#0f172a">Feb – Mar</text>
+    
+    <g filter="url(#cardShadow)">
+      <rect x="60" y="-42" width="270" height="84" fill="#ffffff" />
+      <rect x="60" y="-42" width="270" height="28" fill="url(#mcfGrad)" />
+    </g>
+    <text x="195" y="-23" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">Posts Published</text>
+    <text x="195" y="8" text-anchor="middle" font-size="13" fill="#111827">Positions appear on</text>
+    <text x="195" y="26" text-anchor="middle" font-size="13" fill="#111827">Galaxie / Odyssée</text>
+  </g>
+
+
+  
+  
+  
+  <g transform="translate(0, 395)">
+    <line x1="410" y1="0" x2="490" y2="0" stroke="#2233ee" stroke-width="3" />
+    <circle cx="410" cy="0" r="6" fill="#0f172a" stroke="#2233ee" stroke-width="2.5" />
+    <text x="392" y="5" text-anchor="end" font-size="14" font-weight="bold" fill="#0f172a">March</text>
+    
+    <g filter="url(#cardShadow)">
+      <rect x="490" y="-42" width="270" height="84" fill="#ffffff" />
+      <rect x="490" y="-42" width="270" height="28" fill="url(#cnrsGrad)" />
+    </g>
+    <text x="625" y="-23" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">CNRS Interviews</text>
+    <text x="625" y="8" text-anchor="middle" font-size="13" fill="#111827">Section auditions</text>
+    <text x="625" y="26" text-anchor="middle" font-size="13" fill="#111827">(Admissibility)</text>
+  </g>
+
+
+  
+  
+  
+  <g transform="translate(0, 485)">
+    <line x1="330" y1="0" x2="410" y2="0" stroke="#2233ee" stroke-width="3" />
+    <circle cx="410" cy="0" r="6" fill="#0f172a" stroke="#2233ee" stroke-width="2.5" />
+    <text x="428" y="5" text-anchor="start" font-size="14" font-weight="bold" fill="#0f172a">End Mar – Mid Apr</text>
+    
+    <g filter="url(#cardShadow)">
+      <rect x="60" y="-42" width="270" height="84" fill="#ffffff" />
+      <rect x="60" y="-42" width="270" height="28" fill="url(#mcfGrad)" />
+    </g>
+    <text x="195" y="-23" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">Applications</text>
+    <text x="195" y="8" text-anchor="middle" font-size="13" fill="#111827">Submission deadlines</text>
+    <text x="195" y="26" text-anchor="middle" font-size="13" fill="#111827">for candidate files</text>
+  </g>
+
+
+  
+  
+  
+  <g transform="translate(0, 580)">
+    <line x1="330" y1="0" x2="410" y2="0" stroke="#2233ee" stroke-width="3" />
+    <circle cx="410" cy="0" r="6" fill="#0f172a" stroke="#2233ee" stroke-width="2.5" />
+    <text x="428" y="5" text-anchor="start" font-size="14" font-weight="bold" fill="#0f172a">Mid-May</text>
+    
+    <g filter="url(#cardShadow)">
+      <rect x="60" y="-42" width="270" height="84" fill="#ffffff" />
+      <rect x="60" y="-42" width="270" height="28" fill="url(#mcfGrad)" />
+    </g>
+    <text x="195" y="-23" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">MCF Interviews</text>
+    <text x="195" y="8" text-anchor="middle" font-size="13" fill="#111827">Auditions before</text>
+    <text x="195" y="26" text-anchor="middle" font-size="13" fill="#111827">selection committees</text>
+  </g>
+
+
+  
+  
+  
+  <g transform="translate(0, 660)">
+    <line x1="410" y1="0" x2="490" y2="0" stroke="#2233ee" stroke-width="3" />
+    <circle cx="410" cy="0" r="6" fill="#0f172a" stroke="#2233ee" stroke-width="2.5" />
+    <text x="392" y="5" text-anchor="end" font-size="14" font-weight="bold" fill="#0f172a">May – June</text>
+    
+    <g filter="url(#cardShadow)">
+      <rect x="490" y="-42" width="270" height="84" fill="#ffffff" />
+      <rect x="490" y="-42" width="270" height="28" fill="url(#cnrsGrad)" />
+    </g>
+    <text x="625" y="-23" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">CNRS Results</text>
+    <text x="625" y="8" text-anchor="middle" font-size="13" fill="#111827">Jury d'admission</text>
+    <text x="625" y="26" text-anchor="middle" font-size="13" fill="#111827">&amp; final rankings</text>
+  </g>
+
+
+  
+  
+  
+  <g transform="translate(0, 740)">
+    <line x1="330" y1="0" x2="410" y2="0" stroke="#2233ee" stroke-width="3" />
+    <circle cx="410" cy="0" r="6" fill="#0f172a" stroke="#2233ee" stroke-width="2.5" />
+    <text x="428" y="5" text-anchor="start" font-size="14" font-weight="bold" fill="#0f172a">~3rd Week of June</text>
+    
+    <g filter="url(#cardShadow)">
+      <rect x="60" y="-42" width="270" height="84" fill="#ffffff" />
+      <rect x="60" y="-42" width="270" height="28" fill="url(#mcfGrad)" />
+    </g>
+    <text x="195" y="-23" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">MCF Results</text>
+    <text x="195" y="8" text-anchor="middle" font-size="13" fill="#111827">Final rankings &amp;</text>
+    <text x="195" y="26" text-anchor="middle" font-size="13" fill="#111827">offer acceptance</text>
+  </g>
+
+</svg>
